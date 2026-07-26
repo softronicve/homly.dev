@@ -1,0 +1,79 @@
+/* Se inyecta envuelto en @scope, así nada de esto se escapa del componente. */
+
+.barra {
+  display: flex;
+  gap: .5rem;
+  margin-bottom: .75rem;
+}
+
+.barra input {
+  flex: 1;
+  min-width: 0;
+  padding: .6rem .8rem;
+  font: inherit;
+  color: inherit;
+  background: var(--hom-bg);
+  border: 1px solid var(--hom-border);
+  border-radius: 8px;
+}
+
+.barra input:focus-visible {
+  outline: 2px solid var(--hom-accent);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+
+.barra button {
+  padding: .6rem .9rem;
+  font: inherit;
+  color: var(--hom-muted);
+  background: none;
+  border: 1px solid var(--hom-border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.barra button:hover { color: var(--hom-fg); }
+
+.cuenta {
+  margin: 0 0 .75rem;
+  font-size: .85rem;
+  color: var(--hom-muted);
+}
+
+.lista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: .4rem;
+}
+
+.lista li {
+  display: grid;
+  grid-template-columns: minmax(9rem, auto) 1fr;
+  gap: .25rem 1rem;
+  align-items: baseline;
+  padding: .6rem .8rem;
+  border: 1px solid var(--hom-border);
+  border-radius: 8px;
+}
+
+.lista code {
+  font-family: var(--hom-mono);
+  font-size: .85rem;
+  color: var(--hom-accent);
+}
+
+.lista span { color: var(--hom-muted); font-size: .92rem; }
+
+.vacio {
+  padding: .8rem;
+  color: var(--hom-muted);
+  border: 1px dashed var(--hom-border);
+  border-radius: 8px;
+}
+
+@media (max-width: 34rem) {
+  .lista li { grid-template-columns: 1fr; }
+}
