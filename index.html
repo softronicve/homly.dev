@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>homly.js — Web Components con señales, sin build</title>
-<meta name="description" content="Micro-framework de Web Components con reactividad por señales. Vanilla JS, cero dependencias y sin paso de build: 4,9 KB gzip y un tag script.">
+<meta name="description" content="Micro-framework de Web Components con reactividad por señales. Vanilla JS, cero dependencias y sin paso de build: 5,1 KB gzip y un tag script.">
 <link rel="canonical" href="https://homly.dev/">
 
 <meta property="og:type" content="website">
@@ -128,8 +128,8 @@ customElements.define('mi-contador', Contador);</code></pre>
   <p class="demo-nota">
     Es una isla real: <code>data-model</code> para el input, una <code>computed</code>
     para filtrar y <code>data-for</code> para la lista. El filtro vive en la URL
-    —probá <a href="/?q=bind">/?q=bind</a>— así un resultado se puede compartir por link.
-    Todo lo demás de esta página es HTML servido.
+    —prueba <a href="/?q=bind">/?q=bind</a>— así un resultado se puede compartir por enlace.
+    Todo lo demás de esta página es HTML entregado por el servidor.
   </p>
 </div>
 
@@ -137,8 +137,8 @@ customElements.define('mi-contador', Contador);</code></pre>
 <ul class="porques">
   <li>
     <h3>Sin toolchain</h3>
-    <p>Ni <code>node_modules</code>, ni bundler, ni config. Editás un archivo y recargás.
-       Esta misma página se despliega con un <code>git pull</code>.</p>
+    <p>Ni <code>node_modules</code>, ni bundler, ni configuración. Editas un archivo y recargas.
+       Esta misma página se publica con un <code>git pull</code>.</p>
   </li>
   <li>
     <h3>Señales, no Virtual DOM</h3>
@@ -153,7 +153,7 @@ customElements.define('mi-contador', Contador);</code></pre>
   <li>
     <h3>Se lee entero</h3>
     <p>Un solo archivo, 568 líneas de código con su JSDoc al lado. Cuando algo falla,
-       podés leer por qué.</p>
+       puedes leer por qué.</p>
   </li>
 </ul>
 

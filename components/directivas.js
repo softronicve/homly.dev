@@ -4,9 +4,9 @@ import { HomlyComponent, Homly } from 'homly';
  * Buscador de directivas de homly.
  *
  * Es la isla principal de la landing y hace doble trabajo: documenta las directivas
- * y, al mismo tiempo, es el ejemplo corriendo de cómo se filtra un listado con homly
+ * y, al mismo tiempo, es el ejemplo en vivo de cómo se filtra un listado con homly
  * —`data-model` + `computed` + `data-for`— con el filtro espejado en `?q=` para que
- * un resultado se pueda compartir por link.
+ * un resultado se pueda compartir por enlace.
  */
 const DIRECTIVAS = [
   { nombre: 'data-bind',       desc: 'Escribe el valor de la señal en el texto del elemento.' },
