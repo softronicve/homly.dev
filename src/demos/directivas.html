@@ -1,0 +1,12 @@
+<div class="demo-controls">
+  <label>Texto de la señal<input value="Señal conectada" data-model="text"></label>
+  <label class="check"><input type="checkbox" data-model="visible" checked> Mostrar el texto</label>
+  <button type="button" data-action="toggle">Alternar clase</button>
+  <button type="button" data-action="reverse">Invertir lista</button>
+</div>
+<p class="directive-output" data-bind-class="directive-selected:selected" data-if="visible" data-bind="text"></p>
+<p><a data-bind-attr="href:pageLink">Consulta la política de URLs</a></p>
+<ol class="demo-list">
+  <template data-for="entries" data-key="id" data-index="index"><li><span data-bind="index"></span> · <span data-bind="text"></span></li></template>
+</ol>
+<signal-inspector></signal-inspector>

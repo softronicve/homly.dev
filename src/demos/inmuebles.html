@@ -1,0 +1,27 @@
+<form class="demo-controls" aria-label="Filtros del catálogo" data-action="submit->refresh">
+  <label>Ciudad<select data-model="city" name="city">
+    <option value="" selected>Todas</option><option>Caracas</option><option>Valencia</option><option>Maracaibo</option>
+  </select></label>
+  <label>Precio mínimo (USD)<input name="min" type="number" min="0" step="1000" value="0" data-model="min"></label>
+  <label>Precio máximo (USD)<input name="max" type="number" min="0" step="1000" value="250000" data-model="max"></label>
+  <label>Orden<select name="sort" data-model="sort">
+    <option value="asc" selected>Menor precio</option><option value="desc">Mayor precio</option>
+  </select></label>
+  <fieldset class="wide"><legend>Tipo de inmueble</legend>
+    <label class="check"><input name="tipo" type="checkbox" value="casa" data-model="tipo"> Casa</label>
+    <label class="check"><input name="tipo" type="checkbox" value="apto" data-model="tipo"> Apartamento</label>
+  </fieldset>
+  <label>Latencia (ms)<input type="number" min="0" max="3000" step="100" value="420" data-model="delay"></label>
+  <label class="check"><input type="checkbox" data-model="disorder"> Simular red lenta desordenada</label>
+  <label class="check"><input type="checkbox" data-model="fail"> Simular fallo</label>
+  <button type="button" data-action="refresh">Recargar resultados</button>
+</form>
+<p class="demo-status" role="status" data-bind="status"></p>
+<p data-bind-attr="hidden:hideEmpty">No hay propiedades que coincidan con esos filtros.</p>
+<ul class="demo-list" aria-label="Propiedades">
+  <template data-for="results" data-key="id">
+    <li><strong data-bind="name"></strong><small data-bind="details"></small><span class="mono" data-bind="cost"></span></li>
+  </template>
+</ul>
+<p class="demo-note">Canceladas: <output data-bind="aborted"></output> · Respuestas tardías descartadas: <output data-bind="late"></output></p>
+<signal-inspector></signal-inspector>

@@ -1,0 +1,19 @@
+<form class="demo-controls" method="post" data-action="submit->reserve" novalidate>
+  <label>Nombre<input name="customer" type="text" autocomplete="off" data-model="customer" aria-describedby="customer-error">
+    <span class="field-error" id="customer-error" data-bind="customerError"></span></label>
+  <label>Correo de ejemplo<input name="email" type="email" autocomplete="off" data-model="email" aria-describedby="email-error">
+    <span class="field-error" id="email-error" data-bind="emailError"></span></label>
+  <label>Importe base (USD)<input name="amount" type="number" min="1" step="0.01" value="100" data-model="amount" aria-describedby="amount-error">
+    <span class="field-error" id="amount-error" data-bind="amountError"></span></label>
+  <label>Moneda<select data-model="currency" name="currency">
+    <option value="USD" selected>USD</option><option value="VES">VES</option>
+  </select></label>
+  <label>Tasa simulada (VES por USD)<input type="number" min="0.01" step="0.01" value="48" data-model="rate" aria-describedby="rate-error">
+    <span class="field-error" id="rate-error" data-bind="rateError"></span></label>
+  <label>Latencia (ms)<input type="number" min="0" max="3000" step="100" value="700" data-model="delay"></label>
+  <label class="check wide"><input type="checkbox" data-model="fail"> Simular fallo de red</label>
+  <p class="demo-total">Total <output data-bind="quote"></output></p>
+  <button class="primary" type="submit" data-action="send" data-loading-text="Procesando...">Reservar</button>
+</form>
+<p class="demo-status" data-bind="status" role="status"></p>
+<signal-inspector></signal-inspector>
