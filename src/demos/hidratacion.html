@@ -1,0 +1,15 @@
+<dl class="hydration-readout">
+  <div><dt>Mutaciones al hidratar</dt><dd><output data-bind="measured"></output></dd></div>
+  <div><dt>Valor de la señal</dt><dd><output data-bind="count"></output></dd></div>
+</dl>
+<ul class="demo-list" aria-label="Filas prerenderizadas">
+  <template data-for="rows" data-key="id" data-index="index">
+    <li><small>Índice <span data-bind="index"></span></small><strong data-bind="name"></strong></li>
+  </template>
+</ul>
+<div class="demo-controls">
+  <button type="button" data-action="increment">Incrementar señal</button>
+  <button type="button" data-action="reverse">Reordenar filas</button>
+</div>
+<p class="demo-note">La medición termina antes de la primera interacción. La pestaña SSR HTML conserva el fragmento que entregó el servidor.</p>
+<signal-inspector></signal-inspector>

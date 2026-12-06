@@ -1,0 +1,67 @@
+@scope (code-sandbox-tabs) {
+  .sandbox {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: .75rem;
+    margin-block: 1rem;
+  }
+  .sandbox-source { display: flex; flex-direction: column; align-self: start; }
+  .tab-bar { display: flex; flex-wrap: wrap; gap: .12rem; padding: .4rem; border-bottom: 1px solid var(--code-line); }
+  [role="tab"] { border: 1px solid transparent; background: transparent; color: var(--code-muted); font: .74rem var(--mono); padding: .42rem .5rem; }
+  [role="tab"]:hover, [role="tab"][aria-selected="true"] { color: var(--code-ink); background: var(--code-line); }
+  .sandbox-copy { text-align: right; padding: .35rem .5rem 0; min-height: 1rem; }
+  .sandbox-source pre { max-height: 24rem; font-size: .76rem; }
+  .source-extra { margin: 0; padding: .5rem .85rem; border-top: 1px solid var(--code-line); font-size: .76rem; }
+  .source-extra a { color: var(--code-muted); }
+  .sandbox-preview { min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: .55rem; padding: .95rem; }
+  .preview-label { margin-bottom: .8rem; }
+  .demo-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; gap: .55rem .7rem; margin-bottom: .7rem; }
+  .demo-controls label, lead-note label { display: grid; align-self: start; gap: .24rem; min-width: 0; font-size: .8rem; }
+  .demo-controls .wide { grid-column: 1 / -1; }
+  .demo-controls .check { display: flex; gap: .32rem; align-items: center; }
+  .demo-controls fieldset { display: flex; flex-wrap: wrap; gap: .4rem .8rem; min-width: 0; margin: 0; border: 1px solid var(--line); padding: .35rem .55rem; }
+  .demo-controls legend { color: var(--muted); font-size: .76rem; padding-inline: .22rem; }
+  .demo-controls input, .demo-controls select, lead-note input { width: 100%; min-width: 0; }
+  .demo-controls .check input { width: auto; margin: 0; }
+  .demo-controls button, .demo-list button { font-size: .76rem; }
+  .demo-status { color: var(--accent); padding-block: .4rem; margin: .3rem 0; font-size: .82rem; }
+  .demo-list { margin: 0 0 .75rem; padding: 0; list-style: none; font-size: .87rem; }
+  .demo-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .18rem .4rem; align-items: center; border-top: 1px solid var(--line); padding-block: .42rem; }
+  .demo-list li small { grid-column: 1; color: var(--muted); font-size: .73rem; }
+  .demo-list li .mono { grid-column: 2; grid-row: 1; font-size: .77rem; }
+  .demo-list li button { justify-self: start; }
+  .lead-list li { grid-template-columns: minmax(0, 1fr); }
+  .lead-list li .mono { grid-column: 1; grid-row: auto; color: var(--accent); }
+  .lead-actions { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .demo-note { color: var(--muted); font-size: .77rem; margin: .65rem 0; }
+  .demo-total { font-weight: 650; margin: 0; }
+  .demo-total output { display: block; font-family: var(--mono); }
+  .field-error { color: var(--danger); }
+  .field-error:empty { display: none; }
+  .hydration-readout { margin: 0 0 .6rem; display: grid; grid-template-columns: repeat(2, 1fr); border-block: 1px solid var(--line); }
+  .hydration-readout > div { padding: .45rem .4rem; }
+  .hydration-readout > div + div { border-left: 1px solid var(--line); }
+  .hydration-readout dt { color: var(--muted); font-size: .75rem; }
+  .hydration-readout dd { margin: 0; font: 700 .95rem/1.4 var(--mono); }
+  .directive-output { padding: .35rem .55rem; border: 1px solid var(--line); }
+  .directive-selected { background: var(--tint); border-color: var(--accent); }
+}
+
+@scope (signal-inspector) {
+  details { border: 1px solid var(--line); margin-top: .85rem; padding: .45rem; border-radius: .35rem; background: var(--subtle); }
+  summary { cursor: pointer; font-size: .76rem; font-weight: 650; }
+  summary span { margin-inline-start: .3rem; color: var(--muted); font-weight: 400; }
+  pre { overflow: auto; max-height: 12rem; margin: .45rem .15rem 0; font: .72rem/1.5 var(--mono); }
+}
+
+@media (max-width: 66rem) {
+  @scope (code-sandbox-tabs) {
+    .sandbox { grid-template-columns: minmax(0, 1fr); }
+    .sandbox-preview { grid-row: 1; }
+  }
+}
+@media (max-width: 25rem) {
+  @scope (code-sandbox-tabs) {
+    .demo-controls { grid-template-columns: minmax(0, 1fr); }
+  }
+}

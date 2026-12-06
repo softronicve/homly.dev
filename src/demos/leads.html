@@ -1,0 +1,21 @@
+<div class="demo-controls">
+  <label class="check"><input type="checkbox" data-model="esAdmin" checked> Vista de administrador</label>
+  <label>Latencia del borrado (ms)<input type="number" min="0" max="3000" step="100" value="400" data-model="delay"></label>
+  <button type="button" data-action="reverse">Invertir orden</button>
+</div>
+<p class="demo-status" role="status" data-bind="status"></p>
+<ol class="demo-list lead-list" aria-label="Oportunidades">
+  <template data-for="leads" data-key="id" data-index="position">
+    <li>
+      <small><span data-bind="id"></span> · Índice <b data-bind="position"></b></small>
+      <strong data-bind="name"></strong><span data-bind="project"></span>
+      <span class="mono" data-bind="stage"></span>
+      <lead-note><label>Nota local<input placeholder="Escribe y reordena" data-model="note"></label></lead-note>
+      <div class="lead-actions">
+        <button type="button" data-action="advance">Cambiar etapa</button>
+        <button type="button" data-action="remove" data-loading-text="Borrando…" data-if="esAdmin">Borrar</button>
+      </div>
+    </li>
+  </template>
+</ol>
+<signal-inspector></signal-inspector>

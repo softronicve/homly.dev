@@ -1,0 +1,13 @@
+<ul class="demo-list" aria-label="Servicios">
+  <template data-for="products" data-key="id">
+    <li><strong data-bind="name"></strong><span class="mono" data-bind="cost"></span>
+      <button type="button" data-action="add">Añadir al carrito</button></li>
+  </template>
+</ul>
+<p class="demo-total">Total <output data-bind="total"></output></p>
+<div class="demo-controls">
+  <button type="button" data-action="remove">Quitar el último</button>
+  <button type="button" data-action="clear">Vaciar carrito</button>
+</div>
+<p class="demo-note">El indicador de la barra superior lee el mismo store que este catálogo.</p>
+<signal-inspector></signal-inspector>
